@@ -5,3 +5,4 @@ from agent.config import AgentConfig
 
 __version__ = "0.1.0"
 __all__ = ["Agent", "AgentConfig"]
+print('AGENT_INIT_EXECUTED')

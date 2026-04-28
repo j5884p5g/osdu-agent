@@ -2315,3 +2315,4 @@ async def async_main(args: Optional[list[str]] = None) -> int:
 def main() -> int:
     """Synchronous entry point for console_scripts."""
     return asyncio.run(async_main())
+print('CLI_EXECUTED')
